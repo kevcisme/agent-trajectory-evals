@@ -10,7 +10,7 @@ This is the core layer of a three-repo AI-evals portfolio. It is designed to plu
 
 ## Why this exists
 
-Hiring managers in AI engineering are rightly skeptical of "I built a chatbot" portfolios. This repo is meant to show the other half of the job: **measuring** agents, not just prompting them.
+I was encountering pretty similar problems across builds for evals and I didn't see any repos that solved this in the more obvious way. When deploying stuff into an LLM or agentic system, you're mostly trying to figure out if the system is degrading or improving. This reminded me a lot of past instances in machine learning where we tried to measure model drift. 
 
 - A deterministic DAG grader catches hallucinated API parameters and skipped safety checks without calling a model.
 - A pluggable SUT protocol means the same grader can score a tiny fixture agent today and [Toduo](https://github.com/kevcisme) (LLM task extraction, embeddings, pgvector) later.

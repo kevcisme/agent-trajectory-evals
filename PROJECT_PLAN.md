@@ -1,12 +1,10 @@
 # Project plan: agent-trajectory-evals
 
-## Goal and why it matters for hiring
+## Goal
 
-Build a flagship eval harness that a senior AI engineer would actually use: one that scores **how** an agent got to an answer, not just the final string.
 
 Most public "agent eval" demos score the last message. That hides the failure mode that matters in production — a hallucinated tool argument, a skipped safety check, a bad retrieval hop ten steps earlier. This repo makes the trajectory the unit of accountability, then adds the two tools you need once you can see the hops: a counterfactual replay debugger, and a judge you have actually calibrated.
 
-The hiring story is specific. Kevin Coyle is Director, AI & Analytics and a Member of the Technical Staff at Alvarez & Marsal, and teaches Software Engineering for AI and Deploying AI at Scale at Caltech. The work this harness measures is the work he already does: production retrieval, agents, and evaluation. A public, tight implementation of trajectory grading plus a methodology write-up is much stronger portfolio evidence than another consumer app.
 
 ## Scope
 

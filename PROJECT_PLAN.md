@@ -120,7 +120,7 @@ The DAG is data, not code: nodes name tools or safety checks, edges are legal tr
 
 **API options (optional, never required to run tests)**
 
-- OpenAI or Azure OpenAI (matches the A&M stack) for the judge and for a stronger SUT.
+- OpenAI or Azure OpenAI for the judge and for a stronger SUT.
 - Anthropic as a second judge, useful for the self-preference probe.
 
 Keys stay in the environment, never in the repo. CI uses only the deterministic grader and fixtures.
@@ -140,7 +140,7 @@ Keys stay in the environment, never in the repo. CI uses only the deterministic 
 - **Judge calibration theater.** A bias table on 20 labels is not a calibration. Mitigation: size the set with MDE math and refuse to publish a number the n cannot support.
 - **Toduo coupling.** Toduo is a private-ish side project; the adapter must degrade to recorded fixtures so the harness stays reproducible if Toduo is down or closed.
 - **Scope creep into an agent framework.** Mitigation: the SUT protocol stays small (`run(task) -> Trajectory`).
-- **Leaking internal A&M systems.** Mitigation: no client data, no internal prompts. Public write-ups use the toy agent, Toduo, or synthetic tasks.
+- **Leaking private systems or data.** Mitigation: no private or client data, no internal prompts. Public write-ups use the toy agent, Toduo, or synthetic tasks.
 
 ## Blog-post / write-up plan (methodology teardown)
 

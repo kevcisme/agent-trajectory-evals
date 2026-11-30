@@ -4,7 +4,7 @@ Step-level trajectory grading, counterfactual replay, and a calibrated LLM-as-a-
 
 Final-answer evals hide the exact step where an agent breaks. This harness treats the **trajectory** as the unit of accountability: every LLM hop and tool call is recorded, scored against a deterministic DAG, and (later) replayed after a single-node swap.
 
-This is the core layer of a three-repo AI-evals portfolio. It is designed to plug into [`eval-rigor`](../eval-rigor) (significance + CI gate) and to sit under the same `SystemUnderTest` protocol as [`rag-agent-redteam`](../rag-agent-redteam).
+This is the core layer of a three-repo AI-evals toolkit. It is designed to plug into [`eval-rigor`](../eval-rigor) (significance + CI gate) and to sit under the same `SystemUnderTest` protocol as [`rag-agent-redteam`](../rag-agent-redteam).
 
 > Status: scaffold. The DAG grader, toy RAG/tool agent, and in-memory recorder are implemented and tested. Replay and the calibrated judge are typed stubs with a plan in [PROJECT_PLAN.md](PROJECT_PLAN.md).
 
